@@ -28,10 +28,10 @@ Size, with a source and a date. Growth direction, not just magnitude.
 
 ## 2. Teardown
 
-8–12 numbered challenges. Format:
+8–12 numbered challenges. Open each one on what's true in that part of the thinking, then the constraint that breaks it. Format:
 
 ```
-**C1. [Claim of what's wrong.]**
+**C1. [What's right here, and the constraint that breaks it.]**
 [Specific evidence — named competitor, real number, quoted complaint.]
 → **Change:** [concrete revision to the plan]
 ```

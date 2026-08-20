@@ -5,6 +5,28 @@ All notable changes to this skill are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **Challenges now open on what's true, not on what's wrong.** The skill's stated core
+  belief — that ideas fail because the obvious version is already built, not because they
+  are bad — was already a "yes, but" argument, but the challenge format instructed the
+  opposite: `[One-sentence claim of what's wrong.]`. The format now asks for what's right
+  in that part of the thinking followed by the constraint that breaks it. This is a
+  persuasion change rather than a softening one: granting the strongest version of the
+  user's idea before dismantling it leaves them nowhere to retreat to.
+- A third calibration rule, **earn the concession**, guards against the failure mode this
+  invites. A generic "there's real demand here" is flattery and reads as management; the
+  concession has to be specific or it should be omitted. The fatal-flaw rule now says
+  explicitly to skip the concession entirely when nothing in a challenge survives.
+- The worked example's twelve challenge openers were rewritten to match. Testing during
+  1.1.0 established that the example anchors behaviour harder than the instructions do, so
+  leaving it in the old form would have quietly defeated the change.
+- `scripts/package.sh` accepts a variant name (`bash scripts/package.sh yesbut`) and
+  builds a renamed, version-suffixed bundle, so two tone variants can be installed side by
+  side and compared. The source tree is not modified.
+
 ## [1.1.0] — 2026-08-07
 
 ### Added
