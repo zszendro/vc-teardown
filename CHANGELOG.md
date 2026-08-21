@@ -5,7 +5,7 @@ All notable changes to this skill are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.0] — 2026-08-08
 
 ### Changed
 
@@ -26,6 +26,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `scripts/package.sh` accepts a variant name (`bash scripts/package.sh yesbut`) and
   builds a renamed, version-suffixed bundle, so two tone variants can be installed side by
   side and compared. The source tree is not modified.
+
+### Evidence
+
+Validated by running 1.1.0 and the new tone against the same two ideas, chosen to sit at
+opposite ends of the merit spectrum.
+
+On a **near-dead idea** (a landlord-rating site in a market with 1,800 available homes),
+the two outputs were near-identical in warmth — 3 of 13 concession-led before, 3 of 12
+after. The skip-the-concession rule fired visibly: *"This is the fatal objection and it
+has no good answer in the original framing."* The scale verdict got harder, not softer.
+
+On an **idea with real merit** (retired tradespeople selling independent advice),
+concession-led openers went from roughly 0 of 12 to 7 of 13, and the key insight migrated
+out of a `→ Change` line into a challenge headline — *"Independence is the actual product,
+and you haven't named it yet."* Challenges with nothing to grant, on gas regulation and
+professional indemnity, still opened cold.
+
+Near-zero change where the idea doesn't deserve it, large change where it does. That is
+the rule behaving as a claim about where the truth sits rather than an instruction to be
+kinder.
 
 ## [1.1.0] — 2026-08-07
 
@@ -105,5 +125,6 @@ First public release of the vc-teardown Claude Skill.
 - `references/plan-template.md` — the output document structure, sections 0–9 plus the
   original-idea appendix.
 
+[1.2.0]: https://github.com/zszendro/vc-teardown/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/zszendro/vc-teardown/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/zszendro/vc-teardown/releases/tag/v1.0.1

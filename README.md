@@ -44,6 +44,8 @@ Three constraints do the work:
 
 It's also calibrated not to be contrarian for sport. If a challenge has a good answer, it says so and moves on. Manufactured objections cost credibility on the real ones.
 
+Each challenge starts from what's *true* in your thinking before naming the constraint that breaks it — which is a persuasion choice rather than a softer one. Granting the strongest version of an idea before dismantling it leaves nowhere to retreat to. Where nothing survives, it skips the concession and says so plainly.
+
 ---
 
 ## Install
