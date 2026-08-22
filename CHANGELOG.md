@@ -47,6 +47,9 @@ Near-zero change where the idea doesn't deserve it, large change where it does. 
 the rule behaving as a claim about where the truth sits rather than an instruction to be
 kinder.
 
+Full write-up, every challenge opener from all four runs, and the complete outputs:
+[`docs/tone-comparison.md`](docs/tone-comparison.md).
+
 ## [1.1.0] — 2026-08-07
 
 ### Added

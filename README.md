@@ -46,6 +46,8 @@ It's also calibrated not to be contrarian for sport. If a challenge has a good a
 
 Each challenge starts from what's *true* in your thinking before naming the constraint that breaks it — which is a persuasion choice rather than a softer one. Granting the strongest version of an idea before dismantling it leaves nowhere to retreat to. Where nothing survives, it skips the concession and says so plainly.
 
+That last change was A/B tested against the previous version on two ideas — one with genuine merit, one structurally doomed — to check it hadn't gone soft. On the doomed idea the two versions came back near-identical; on the good one the difference was large. [The full side-by-side is here](docs/tone-comparison.md), including the complete outputs, so you can judge it rather than take my word for it.
+
 ---
 
 ## Install
