@@ -160,12 +160,13 @@ the same penetration is $1.5M.
 → **Change:** state plainly that this is a bootstrap SaaS, not a venture business, and
 that the funded competitors are playing a different game rather than the same one badly.
 
-**Surviving thesis:** *An AI permit drafter is dead on arrival — PermitFlow has $85M and
-Procore distribution for exactly that, drafting is commoditising, and Denver just fixed
-the delay that motivated the idea. What survives is narrower: a first-time-approval tool
-for the small residential contractors nobody funded can afford to serve, owned by whoever
-accumulates the correction-letter corpus — which is correspondence, not public record, and
-is the one asset Shovels' 170M permits don't contain.*
+**Surviving thesis:** *Your read that permitting is miserable and underserved is right;
+drafting is the wrong place to attack it — PermitFlow has $85M and Procore distribution
+for exactly that, drafting is commoditising, and Denver just fixed the delay that
+motivated the idea. The business is a first-time-approval tool for the small residential
+contractors nobody funded can afford to serve, owned by whoever accumulates the
+correction-letter corpus — which is correspondence, not public record, and is the one
+asset Shovels' 170M permits don't contain.*
 
 ---
 

@@ -3,7 +3,7 @@ name: vc-teardown
 description: Stress-test a business idea as a skeptical VC, then rebuild it into a business plan with a defensible moat, business model, GTM, unit economics and kill criteria. Use this whenever the user describes a startup idea, product concept, app idea, side business, marketplace, portal, platform or "I'm thinking of building X" — however briefly or vaguely they describe it — and especially when they ask to validate it, poke holes in it, challenge assumptions, act as a VC or investor, find the moat, or write a business plan, MVP scope, or go-to-market. Also use when the user wants a second opinion on whether an idea is worth building, or asks what the competition looks like.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # VC Teardown → Moat → Plan
@@ -70,7 +70,9 @@ The `→ Change` line is what separates this from criticism. If a challenge prod
 
 Read `references/challenge-library.md` for the standard attack surfaces to work through — competition, monetization, cold start, distribution, buyer incentive, sales cycle, regulatory/liability, founder-market fit, capital efficiency, defensibility, timing, platform dependency, AI-native risk, and capital intensity. Work through them rather than inventing challenges ad hoc; the library exists so nothing structural gets missed.
 
-Close the teardown with a one-line surviving thesis: *"[Original framing] is dead on arrival; [reframed wedge] is a real business because [reason]."*
+Close the teardown with a one-line surviving thesis — and lead with what survives rather than with the obituary: *"[The true observation underneath the idea] is real; [original framing] is the wrong way to build on it. [Reframed wedge] is the business, because [reason]."*
+
+Avoid opening this line with "dead on arrival" or its cousins. It is the most quotable sentence in the document and the one most likely to make someone stop reading their own plan. Where the idea genuinely is dead, say so plainly once in the verdict — the summary's job is to point at what to build.
 
 Three calibration rules:
 - **Do not soften a fatal flaw.** If the idea is a feature and not a company, say so in those words. When nothing in a challenge survives, skip the concession entirely — a manufactured "yes" in front of a fatal objection is worse than no concession at all, because it tells the user you're managing them.

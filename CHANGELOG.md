@@ -5,6 +5,19 @@ All notable changes to this skill are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] — 2026-08-22
+
+### Changed
+
+- **The surviving thesis no longer opens with "dead on arrival."** 1.2.0 changed how
+  challenges open but left the summary line untouched, so the most quotable sentence in
+  every teardown still led with an obituary — the exact phrasing that prompted the tone
+  work in the first place. It now leads with the true observation underneath the idea,
+  then the reframe. The skill can still say an idea is dead; it says it once, in the
+  verdict, rather than as the headline of the summary.
+- The worked example's surviving thesis was rewritten to match, since the example anchors
+  behaviour more strongly than the instruction does.
+
 ## [1.2.0] — 2026-08-08
 
 ### Changed
@@ -128,6 +141,7 @@ First public release of the vc-teardown Claude Skill.
 - `references/plan-template.md` — the output document structure, sections 0–9 plus the
   original-idea appendix.
 
+[1.2.1]: https://github.com/zszendro/vc-teardown/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/zszendro/vc-teardown/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/zszendro/vc-teardown/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/zszendro/vc-teardown/releases/tag/v1.0.1
