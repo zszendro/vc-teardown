@@ -14,7 +14,7 @@ Most ideas fail not because they're bad, but because the obvious version is alre
 
 **2. Research** — searches for direct incumbents, free substitutes, adjacent software your buyer already pays for, and evidence the pain is real. This step is non-negotiable: skipping it produces generic startup advice.
 
-**3. Teardown** — 8–12 numbered challenges drawn from a library of 20 attack surfaces. Every challenge ends in a concrete revision. Criticism that doesn't change the plan doesn't count.
+**3. Teardown** — 8–12 numbered challenges drawn from a library of 20 attack surfaces. Each opens on what's genuinely right in your thinking, names the constraint that breaks it, and ends in a concrete revision. Criticism that doesn't change the plan doesn't count.
 
 **4. Moat** — the reframe. Twelve patterns for finding defensibility, including the two that do most of the work: *generate the data instead of aggregating it*, and *find the incumbent's metric mismatch*.
 
@@ -43,6 +43,10 @@ Three constraints do the work:
 - **It names the cheapest test.** The experiment that de-risks the biggest assumption usually costs time, not money — and it says explicitly what shouldn't be built until that test passes.
 
 It's also calibrated not to be contrarian for sport. If a challenge has a good answer, it says so and moves on. Manufactured objections cost credibility on the real ones.
+
+Each challenge starts from what's *true* in your thinking before naming the constraint that breaks it — which is a persuasion choice rather than a softer one. Granting the strongest version of an idea before dismantling it leaves nowhere to retreat to. Where nothing survives, it skips the concession and says so plainly.
+
+That last change was A/B tested against the previous version on two ideas — one with genuine merit, one structurally doomed — to check it hadn't gone soft. On the doomed idea the two versions came back near-identical; on the good one the difference was large. [The full side-by-side is here](docs/tone-comparison.md), including the complete outputs, so you can judge it rather than take my word for it.
 
 ---
 
@@ -133,7 +137,7 @@ The output is a hypothesis with kill criteria attached. The point is to go test 
 
 ## Contributing
 
-The reference files are the interesting part. New attack surfaces, new moat patterns, and worked examples from real teardowns are all welcome — especially from categories the current library handles badly (hardware, biotech, regulated finance, deep tech).
+The reference files are the interesting part. New attack surfaces, new moat patterns, and worked examples from real teardowns are all welcome — especially from categories the library still handles badly: biotech, regulated finance, and deep tech. Hardware got a first pass in 1.1.0 with *atoms and capital intensity*, and could use a second from someone who has actually shipped a physical product.
 
 ## License
 

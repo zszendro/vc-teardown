@@ -3,7 +3,7 @@ name: vc-teardown
 description: Stress-test a business idea as a skeptical VC, then rebuild it into a business plan with a defensible moat, business model, GTM, unit economics and kill criteria. Use this whenever the user describes a startup idea, product concept, app idea, side business, marketplace, portal, platform or "I'm thinking of building X" — however briefly or vaguely they describe it — and especially when they ask to validate it, poke holes in it, challenge assumptions, act as a VC or investor, find the moat, or write a business plan, MVP scope, or go-to-market. Also use when the user wants a second opinion on whether an idea is worth building, or asks what the competition looks like.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # VC Teardown → Moat → Plan
@@ -54,13 +54,17 @@ Cite what you find. A teardown grounded in named competitors and quoted complain
 
 Adopt a skeptical VC persona: someone who wants the deal to work but has seen this pattern fail. Direct, specific, unsentimental — not contrarian for sport, and never condescending. Assume the user is capable and wants the truth.
 
+**Start each challenge from what's true.** Most ideas contain a real observation wrapped in a framing that loses — so name the real thing first, then the constraint that breaks it. This is not softening. A challenge that grants the strongest version of the user's thinking and *then* dismantles it is much harder to argue with than one that opens on the defect, because there's nothing left to retreat to.
+
 Write **8–12 numbered challenges**. Each one:
 
 ```
-**C4. [One-sentence claim of what's wrong.]**
+**C4. [What's right in this part of the thinking, and the constraint that breaks it.]**
 [2–4 sentences of specific evidence — named competitor, real number, quoted complaint.]
 → **Change:** [the concrete revision to the plan]
 ```
+
+Vary the sentence shape. Twelve challenges built on an identical "X is right, but Y" template reads as a tic — the rule is about where you start, not the grammar. Watch the two-beat parallel especially ("your X is correct; your Y is not"): once you've used it, reach for a different construction next time — a single sentence that turns on a clause, the concession folded into the evidence rather than stated up front, or a plain statement of what's true followed by the number that undoes it.
 
 The `→ Change` line is what separates this from criticism. If a challenge produces no change, it isn't a real challenge.
 
@@ -68,9 +72,10 @@ Read `references/challenge-library.md` for the standard attack surfaces to work 
 
 Close the teardown with a one-line surviving thesis: *"[Original framing] is dead on arrival; [reframed wedge] is a real business because [reason]."*
 
-Two calibration rules:
-- **Do not soften a fatal flaw.** If the idea is a feature and not a company, say so in those words.
+Three calibration rules:
+- **Do not soften a fatal flaw.** If the idea is a feature and not a company, say so in those words. When nothing in a challenge survives, skip the concession entirely — a manufactured "yes" in front of a fatal objection is worse than no concession at all, because it tells the user you're managing them.
 - **Do not kill a good idea for sport.** If a challenge has a genuinely good answer, say so and move on. Manufactured objections cost you credibility on the real ones.
+- **Earn the concession.** "There's real demand here" is flattery and everyone can feel it. "Your read that the payer isn't the user is correct, and it's the most important thing in your framing" is a concession worth making. If you can't be specific about what's right, don't open with it.
 
 ## 4. Find the moat
 

@@ -61,7 +61,7 @@ The most useful finding in the audit is not the delay. It is the **inconsistency
 
 ## 2. Teardown
 
-**C1. The idea as stated is PermitFlow's core product, and PermitFlow has ~$85M.**
+**C1. You've picked a real and underserved pain — and the drafting version of it is already PermitFlow's core product, funded to ~$85M.**
 Challenge 1. "AI drafts permit applications" is not an unserved gap — it is a funded
 category with a press narrative already attached. PermitFlow raised $31M in 2024 and $54M
 in 2025.[^pf-a][^pf-b] Head-on, at the same feature, against that balance sheet, with no
@@ -69,7 +69,7 @@ capital, is not a plan.
 → **Change:** stop competing on drafting. The only viable entry is a segment or a data
 asset these companies structurally won't pursue. Everything below is the search for one.
 
-**C2. "Why now?" has a bad answer in Denver specifically.**
+**C2. The misery you remember was real. Denver has since largely fixed it.**
 Challenge 17. The founder's pain is real but it is dated. Denver residential review has
 gone from 12–15 weeks to 2–4 weeks.[^sdb] The crisis that motivated the idea has largely
 been fixed by the city itself, and a plan whose value proposition is "permits take
@@ -78,7 +78,7 @@ forever" is selling against a problem the beachhead just solved.
 inconsistency and the resubmission cycle, which the audit documents directly[^audit] —
 and stop pitching speed.
 
-**C3. Drafting is the cheap part; the correction letter is the expensive part.**
+**C3. Right activity, wrong cost inside it — the correction letter is where the money goes, not the drafting.**
 Industry sources are consistent that the most common cause of rejection is missing or
 incomplete documentation rather than a design flaw.[^reject] The costly event is the
 **correction letter** and the resubmission it triggers. One Denver project accrued over
@@ -86,14 +86,14 @@ $24,000 in extra rent and mortgage carrying costs from delay.[^audit]
 → **Change:** reposition from drafting to first-time approval. The unit of value is a
 permit that clears review without a correction letter.
 
-**C4. The base model absorbs generic form-filling within the plan's horizon.**
+**C4. Reaching for a model here is correct. Making the drafting the product is not.**
 Challenge 19. "Extract fields from a PDF and generate a draft" is a general capability
 that improves for free and gets cheaper each quarter. Any product whose value claim is
 that sentence has nothing left when the buyer's existing software ships it.
 → **Change:** assume drafting is free by year two. Move the value to the
 jurisdiction-specific rules, the correction history, and accountability for being wrong.
 
-**C5. Procore distribution is already taken.**
+**C5. Procore is exactly the right place to be, which is why it's already occupied.**
 Challenge 18. PermitFlow has shipped an embedded app on Procore's marketplace since
 2022.[^pf-procore] The obvious integration path into the contractor's existing system of
 record is occupied by the best-funded competitor, and Pulley's angel list includes
@@ -101,7 +101,7 @@ Procore's CEO.[^pulley]
 → **Change:** do not plan on Procore. That also implies not targeting the enterprise
 builders who live in Procore — which points the same direction as C6.
 
-**C6. The funded players sell to developers and agencies, not to small contractors.**
+**C6. Your instinct that the funded players ignore small contractors is correct, and it is the first real opening in this analysis.**
 Challenge 13 and moat pattern 4. GreenLite sells privatised review to
 jurisdictions;[^gl-a] PermitFlow's enterprise motion runs through Procore.[^pf-procore]
 Neither can profitably serve a three-person remodelling crew: the support cost per dollar
@@ -110,7 +110,7 @@ analysis, and it is a real one.
 → **Change:** target small residential contractors and remodellers — the unserved
 majority — explicitly, and design for zero onboarding, no training and no procurement.
 
-**C7. Willingness to pay has a real anchor, and it is lower than it looks.**
+**C7. There is a real price anchor here, and it sits lower than it first appears.**
 Challenge 4. Expediters charge roughly **$500–$2,500** for residential work, with minor
 permits at $200–$400 and major remodels at $500–$1,000; hourly rates run
 $75–$200.[^exp] That sets a credible ceiling. But the honest read is that most small
@@ -119,7 +119,7 @@ competitor is unpaid founder labour, not an invoice.
 → **Change:** price against the resubmission cost, not the expediter invoice, and expect
 the first objection to be "I already do this myself for free."
 
-**C8. The data moat as originally imagined does not exist. A narrower one might.**
+**C8. The instinct to look for a data moat is the right one. The specific data you named is already commoditised — but a narrower version survives.**
 Challenge 9. "Nobody has the data" is false: Shovels.ai has aggregated **170M+ permit
 records from 1,800+ jurisdictions**.[^shovels] Issued-permit records are public and
 already commoditised. What does *not* appear to be aggregated anywhere is the **correction
@@ -130,7 +130,7 @@ jurisdiction by jurisdiction rather than assumed.
 permit records. Instrument for capturing them from day one, and verify the assumption in
 Denver before building anything.
 
-**C9. Liability is unpriced.**
+**C9. Advising rather than certifying is the right posture, and the liability that comes with it is still unpriced.**
 Challenge 10. If the tool asserts a submission is compliant and it isn't, the contractor
 absorbs the delay and possibly a failed inspection. "The AI said so" is not a defence a
 small firm can carry, and it is the first question a serious buyer asks.
@@ -138,21 +138,21 @@ small firm can carry, and it is the first question a serious buyer asks.
 Cap liability in terms, and treat a human-reviewed tier as a later revenue line rather
 than a disclaimer.
 
-**C10. Selling to Denver the city cannot be on the critical path.**
+**C10. The city is a genuine long-term customer. It cannot be the first one.**
 Challenge 8. Municipal procurement runs in quarters, and Accela-class deals average
 $382K[^mkt] — a scale and cycle a bootstrapper cannot wait out. GreenLite raised $78M
 specifically to play that game.[^gl-a][^gl-b]
 → **Change:** the city is not a customer in the first two years. Any municipal
 relationship is opportunistic and free.
 
-**C11. Founder-market fit is strong on domain and absent on distribution.**
+**C11. The domain credibility is real and hard to buy. The distribution to go with it isn't there yet.**
 Challenge 11. Having filed hundreds of permits is genuine credibility and the reason to
 believe the correction-letter thesis. It is not a channel to 200 firms in Denver, and no
 distribution asset was stated.
 → **Change:** name the specific route — supply houses, the local builders' association,
 inspectors — or make recruiting someone who has it an explicit precondition.
 
-**C12. Honest scale, with the arithmetic.**
+**C12. Nothing here is broken. The arithmetic just lands smaller than the framing implies.**
 Challenge 16. *Assumption, not a finding:* ~200 addressable small residential firms in
 Denver metro, 25% penetration at maturity, $250/month. That is 50 customers and
 **$150,000 of annual revenue** from a fully-penetrated beachhead. Ten comparable metros at
